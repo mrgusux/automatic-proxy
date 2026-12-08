@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-07T12:53:41.260771+00:00",
+  "generated_at": "2026-12-08T04:05:45.134537+00:00",
   "sources": [
     {
       "name": "proxyscrape_http",
       "url": "https://api.proxyscrape.com/v2/?request=getproxies&protocol=http&timeout=10000&country=all",
       "success": false,
       "proxies_found": 0,
-      "elapsed_ms": 0.12,
+      "elapsed_ms": 0.11,
       "error": "GET https://api.proxyscrape.com/v2/?request=getproxies&protocol=http&timeout=10000&country=all failed: None",
       "health_score": 0.0
     },
@@ -78,7 +78,7 @@
       "url": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/socks4.txt",
       "success": false,
       "proxies_found": 0,
-      "elapsed_ms": 0.03,
+      "elapsed_ms": 0.02,
       "error": "GET https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/socks4.txt failed: None",
       "health_score": 0.0
     },
@@ -96,7 +96,7 @@
       "url": "https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt",
       "success": false,
       "proxies_found": 0,
-      "elapsed_ms": 0.02,
+      "elapsed_ms": 0.03,
       "error": "GET https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt failed: None",
       "health_score": 0.0
     },
@@ -186,7 +186,7 @@
       "url": "https://raw.githubusercontent.com/mmpx12/proxy-list/master/http.txt",
       "success": false,
       "proxies_found": 0,
-      "elapsed_ms": 0.02,
+      "elapsed_ms": 0.03,
       "error": "GET https://raw.githubusercontent.com/mmpx12/proxy-list/master/http.txt failed: None",
       "health_score": 0.0
     },
@@ -240,7 +240,7 @@
       "url": "https://raw.githubusercontent.com/roosterkid/openproxylist/main/SOCKS4_RAW.txt",
       "success": false,
       "proxies_found": 0,
-      "elapsed_ms": 0.04,
+      "elapsed_ms": 0.02,
       "error": "GET https://raw.githubusercontent.com/roosterkid/openproxylist/main/SOCKS4_RAW.txt failed: None",
       "health_score": 0.0
     },
@@ -249,7 +249,7 @@
       "url": "https://raw.githubusercontent.com/roosterkid/openproxylist/main/SOCKS5_RAW.txt",
       "success": false,
       "proxies_found": 0,
-      "elapsed_ms": 0.03,
+      "elapsed_ms": 0.02,
       "error": "GET https://raw.githubusercontent.com/roosterkid/openproxylist/main/SOCKS5_RAW.txt failed: None",
       "health_score": 0.0
     },
@@ -258,7 +258,7 @@
       "url": "https://raw.githubusercontent.com/MuRongPIG/Proxy-Master/main/http.txt",
       "success": false,
       "proxies_found": 0,
-      "elapsed_ms": 0.06,
+      "elapsed_ms": 0.02,
       "error": "GET https://raw.githubusercontent.com/MuRongPIG/Proxy-Master/main/http.txt failed: None",
       "health_score": 0.0
     },
@@ -267,7 +267,7 @@
       "url": "https://raw.githubusercontent.com/MuRongPIG/Proxy-Master/main/socks4.txt",
       "success": false,
       "proxies_found": 0,
-      "elapsed_ms": 0.03,
+      "elapsed_ms": 0.02,
       "error": "GET https://raw.githubusercontent.com/MuRongPIG/Proxy-Master/main/socks4.txt failed: None",
       "health_score": 0.0
     },
@@ -276,7 +276,7 @@
       "url": "https://raw.githubusercontent.com/MuRongPIG/Proxy-Master/main/socks5.txt",
       "success": false,
       "proxies_found": 0,
-      "elapsed_ms": 0.03,
+      "elapsed_ms": 0.02,
       "error": "GET https://raw.githubusercontent.com/MuRongPIG/Proxy-Master/main/socks5.txt failed: None",
       "health_score": 0.0
     },
@@ -285,7 +285,7 @@
       "url": "https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/all/data.txt",
       "success": false,
       "proxies_found": 0,
-      "elapsed_ms": 0.03,
+      "elapsed_ms": 0.02,
       "error": "GET https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/all/data.txt failed: None",
       "health_score": 0.0
     },
@@ -294,7 +294,7 @@
       "url": "https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/protocols/http/data.txt",
       "success": false,
       "proxies_found": 0,
-      "elapsed_ms": 0.03,
+      "elapsed_ms": 0.02,
       "error": "GET https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/protocols/http/data.txt failed: None",
       "health_score": 0.0
     },
@@ -303,7 +303,7 @@
       "url": "https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/protocols/socks4/data.txt",
       "success": false,
       "proxies_found": 0,
-      "elapsed_ms": 0.03,
+      "elapsed_ms": 0.02,
       "error": "GET https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/protocols/socks4/data.txt failed: None",
       "health_score": 0.0
     },
@@ -312,7 +312,7 @@
       "url": "https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/protocols/socks5/data.txt",
       "success": false,
       "proxies_found": 0,
-      "elapsed_ms": 0.03,
+      "elapsed_ms": 0.02,
       "error": "GET https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/protocols/socks5/data.txt failed: None",
       "health_score": 0.0
     },
@@ -321,7 +321,7 @@
       "url": "https://raw.githubusercontent.com/zloi-user/hideip.me/main/http.txt",
       "success": false,
       "proxies_found": 0,
-      "elapsed_ms": 0.03,
+      "elapsed_ms": 0.02,
       "error": "GET https://raw.githubusercontent.com/zloi-user/hideip.me/main/http.txt failed: None",
       "health_score": 0.0
     },
@@ -330,7 +330,7 @@
       "url": "https://raw.githubusercontent.com/zloi-user/hideip.me/main/https.txt",
       "success": false,
       "proxies_found": 0,
-      "elapsed_ms": 0.03,
+      "elapsed_ms": 0.02,
       "error": "GET https://raw.githubusercontent.com/zloi-user/hideip.me/main/https.txt failed: None",
       "health_score": 0.0
     },
@@ -339,7 +339,7 @@
       "url": "https://raw.githubusercontent.com/zloi-user/hideip.me/main/socks4.txt",
       "success": false,
       "proxies_found": 0,
-      "elapsed_ms": 0.03,
+      "elapsed_ms": 0.02,
       "error": "GET https://raw.githubusercontent.com/zloi-user/hideip.me/main/socks4.txt failed: None",
       "health_score": 0.0
     },
@@ -357,7 +357,7 @@
       "url": "https://raw.githubusercontent.com/Anonym0usWork1221/Free-Proxies/main/proxy_files/http_proxies.txt",
       "success": false,
       "proxies_found": 0,
-      "elapsed_ms": 0.03,
+      "elapsed_ms": 0.02,
       "error": "GET https://raw.githubusercontent.com/Anonym0usWork1221/Free-Proxies/main/proxy_files/http_proxies.txt failed: None",
       "health_score": 0.0
     },
@@ -438,7 +438,7 @@
       "url": "https://proxyspace.pro/http.txt",
       "success": false,
       "proxies_found": 0,
-      "elapsed_ms": 0.03,
+      "elapsed_ms": 0.02,
       "error": "GET https://proxyspace.pro/http.txt failed: None",
       "health_score": 0.0
     },
@@ -465,7 +465,7 @@
       "url": "https://proxyspace.pro/socks5.txt",
       "success": false,
       "proxies_found": 0,
-      "elapsed_ms": 0.03,
+      "elapsed_ms": 0.02,
       "error": "GET https://proxyspace.pro/socks5.txt failed: None",
       "health_score": 0.0
     },
@@ -510,7 +510,7 @@
       "url": "https://www.socks-proxy.net/",
       "success": false,
       "proxies_found": 0,
-      "elapsed_ms": 0.06,
+      "elapsed_ms": 0.02,
       "error": "GET https://www.socks-proxy.net/ failed: None",
       "health_score": 0.0
     },
@@ -519,7 +519,7 @@
       "url": "https://api.openproxylist.xyz/http.txt",
       "success": false,
       "proxies_found": 0,
-      "elapsed_ms": 0.03,
+      "elapsed_ms": 0.04,
       "error": "GET https://api.openproxylist.xyz/http.txt failed: None",
       "health_score": 0.0
     },
@@ -528,7 +528,7 @@
       "url": "https://api.openproxylist.xyz/socks4.txt",
       "success": false,
       "proxies_found": 0,
-      "elapsed_ms": 0.02,
+      "elapsed_ms": 0.03,
       "error": "GET https://api.openproxylist.xyz/socks4.txt failed: None",
       "health_score": 0.0
     },
